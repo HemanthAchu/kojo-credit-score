@@ -27,13 +27,14 @@ const OnboardingScreen = ({ navigation }: Props) => {
         <Text style={styles.title}>Your Credit Score</Text>
 
         <Text style={styles.description}>
-          We provide you with the tools to monitor, understand, and improve your
-          credit score.
+          We provide you with the tools to monitor,{"\n"}
+          understand, and improve your credit score.
         </Text>
 
         <View style={styles.footer}>
           <View style={{ flex: 1, borderWidth: 1, borderColor: "#ffff" }} />
 
+<View style={styles.nextBorder}>
           <TouchableOpacity
             style={styles.nextButton}
             activeOpacity={0.8}
@@ -42,6 +43,7 @@ const OnboardingScreen = ({ navigation }: Props) => {
             <Ionicons name="arrow-forward" size={26} color="#fff" />
           </TouchableOpacity>
         </View>
+      </View>
       </View>
     </View>
   );

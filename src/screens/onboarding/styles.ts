@@ -12,97 +12,64 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
     paddingHorizontal: 20,
-marginTop:50,
+    marginTop: 50,
   },
 
   image: {
     width: "200%",
     height: "100%",
   },
-
-//   bottomContainer: {
-//     flex: 0.32,
-//     paddingHorizontal: 24,
-//     justifyContent: "center",
-//     position: "relative",
-//      transform: [{ translateY: -80 }],
-//   },
-
-//   title: {
-//     fontSize: 34,
-//     fontWeight: "300",
-//     color: "#111",
-//   },
-
-//   description: {
-//     marginTop: 12,
-//     fontSize: 16,
-//     color: "#666",
-//     lineHeight: 24,
-//     width: "82%",
-//   },
-
-//   nextButton: {
-//     position: "absolute",
-//     right: 24,
-//     bottom: 28,
-
-//     width: 64,
-//     height: 64,
-//     borderRadius: 32,
-
-//     backgroundColor: "#4A6CF7",
-
-//     justifyContent: "center",
-//     alignItems: "center",
-
-//     borderWidth: 3,
-//     borderColor: "#BFD1FF",
-//   },
   bottomContainer: {
-  flex: 0.32,
-  paddingHorizontal: 24,
-  justifyContent: "space-between",
-  transform: [{ translateY: -80 }],
-},
+    flex: 0.27,
+    paddingHorizontal: 18,
+    justifyContent: "space-between",
+    transform: [{ translateY: -50 }],
+  },
 
-title: {
-  fontSize: 36,
-  fontWeight: "300", // Closest to 274
-  lineHeight: 42,
-  letterSpacing: 0,
-  fontFamily: "SF Pro Display", // iOS only, if installed
-  color: "#111",
-  
-},
+  title: {
+    fontSize: 33,
+    fontWeight: "300",
+    lineHeight: 42,
+    letterSpacing: 0,
+    fontFamily: "SF Pro Display",
+    color: "#111",
+    marginBottom:14
+  },
 
-description: {
-  marginTop: 12,
-  fontSize: 16,
-  color: "#666",
-  lineHeight: 24,
-  width: "100%", // Full width
-},
+  description: {
+    fontSize: 17,
+    fontWeight: "300",
+    lineHeight: 20,
+    letterSpacing: 0,
+    color: "#000000",
+  },
 
-footer: {
-  flexDirection: "row",
-  justifyContent: "flex-end",
-  marginTop: 30,
-  
-},
+  footer: {
+    flexDirection: "row",
+    justifyContent: "flex-end",
+    marginTop: 30,
+  },
 
-nextButton: {
-  width: 64,
-  height: 64,
-  borderRadius: 32,
-  backgroundColor: "#4A6CF7",
-  justifyContent: "center",
-  alignItems: "center",
-  borderWidth: 3,
-  borderColor: "#BFD1FF",
-  
-},
-  
+  nextBorder: {
+    width: 70,
+    height: 70,
+    borderRadius: 35,
+    borderWidth: 3,
+    borderColor: "#4A6CF7",
+    justifyContent: "center",
+    alignItems: "center",
+  },
+
+  nextButton: {
+    width: 64,
+    height: 64,
+    borderRadius: 32,
+    backgroundColor: "#4A6CF7",
+    justifyContent: "center",
+    alignItems: "center",
+    borderWidth: 4,
+    borderColor: "#ffffff",
+  },
 });
 
 export default styles;

@@ -12,26 +12,42 @@ const BottomTabs = () => {
   return (
     <Tab.Navigator
       screenOptions={({ route }) => ({
-        headerShown: false,
+        headerShown: true,
+
+        tabBarShowLabel: true,
+
         tabBarActiveTintColor: "#4A6CF7",
         tabBarInactiveTintColor: "#999",
+
         tabBarStyle: {
-          height: 60,
+          height: 65,
           paddingBottom: 8,
+          paddingTop: 5,
         },
+
+        tabBarLabelStyle: {
+          fontSize: 12,
+          fontWeight: "600",
+        },
+
         tabBarIcon: ({ color, size }) => {
-          let iconName: keyof typeof Ionicons.glyphMap = "home";
+          let iconName: keyof typeof Ionicons.glyphMap;
 
           switch (route.name) {
             case "Home":
               iconName = "home";
               break;
+
             case "Messages":
               iconName = "chatbubble-outline";
               break;
+
             case "Profile":
               iconName = "person-outline";
               break;
+
+            default:
+              iconName = "home";
           }
 
           return (
@@ -47,16 +63,28 @@ const BottomTabs = () => {
       <Tab.Screen
         name="Home"
         component={HomeScreen}
+        options={{
+          title: "Home",
+          tabBarLabel: "Home",
+        }}
       />
 
       <Tab.Screen
         name="Messages"
         component={MessagesScreen}
+        options={{
+          title: "Messages",
+          tabBarLabel: "Messages",
+        }}
       />
 
       <Tab.Screen
         name="Profile"
         component={ProfileScreen}
+        options={{
+          title: "Profile",
+          tabBarLabel: "Profile",
+        }}
       />
     </Tab.Navigator>
   );

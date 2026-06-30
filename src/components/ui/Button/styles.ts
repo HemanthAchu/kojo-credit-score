@@ -5,7 +5,7 @@ const styles = StyleSheet.create({
   button: {
     backgroundColor: Colors.primary,
     paddingVertical: Spacing.md,
-    borderRadius: Radius.round,
+    borderRadius: Radius.md,
     alignItems: "center",
     justifyContent: "center",
   },

@@ -2,14 +2,17 @@ import { StyleSheet } from "react-native";
 
 export default StyleSheet.create({
   container: {
-    marginBottom: 20,
+    marginBottom: 8,
   },
 
   label: {
-    fontSize: 15,
-    fontWeight: "600",
+    fontSize: 16,
+    fontWeight: "400",
     color: "#1F2937",
     marginBottom: 8,
+    lineHeight: 16,
+    letterSpacing: 0.16,
+    fontFamily: "SF Pro",
   },
 
   required: {
@@ -25,14 +28,18 @@ export default StyleSheet.create({
   countryButton: {
     flexDirection: "row",
     alignItems: "center",
-    justifyContent: "space-between",
-    width: 75,
-    height: 46,
+    justifyContent: "center",
+    width: 65,
+    height: 50,
     borderWidth: 1,
     borderColor: "#D1D5DB",
-    borderRadius: 19,
-    paddingHorizontal: 10,
+    borderRadius: 16,
+    paddingTop: 1,
+    paddingRight: 20,
+    paddingBottom: 1,
+    paddingLeft: 20,
     backgroundColor: "#fff",
+    gap: 10, 
   },
 
   callingCode: {
@@ -43,12 +50,17 @@ export default StyleSheet.create({
 
   input: {
     flex: 1,
-    height: 46,
+    paddingHorizontal: 16,
+    fontSize: 14,
+    width: 65,
+    height: 50,
     borderWidth: 1,
     borderColor: "#D1D5DB",
-    borderRadius: 12,
-    paddingHorizontal: 16,
+    borderRadius: 16,
+    paddingTop: 1,
+    paddingRight: 20,
+    paddingBottom: 1,
+    paddingLeft: 20,
     backgroundColor: "#fff",
-    fontSize: 16,
   },
 });

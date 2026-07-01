@@ -1,11 +1,5 @@
 import React from "react";
-import {
-  View,
-  Text,
-  Image,
-  StyleSheet,
-  TouchableOpacity,
-} from "react-native";
+import { View, Text, Image, StyleSheet, TouchableOpacity } from "react-native";
 
 interface MessageItem {
   id: string;
@@ -47,9 +41,9 @@ const MessageCard = ({ item }: Props) => {
           {item.message}
         </Text>
 
-<View style={styles.timeRow}>
-  <Text style={styles.time}>{item.time}</Text>
-</View>
+        <View style={styles.timeRow}>
+          <Text style={styles.time}>{item.time}</Text>
+        </View>
       </View>
     </TouchableOpacity>
   );
@@ -63,28 +57,23 @@ const styles = StyleSheet.create({
     backgroundColor: "#FFFFFF",
     borderRadius: 18,
     padding: 14,
-    marginBottom: 14,
+    marginBottom: 9,
 
-    shadowColor: "#000",
-    shadowOffset: {
-      width: 0,
-      height: 2,
-    },
-    shadowOpacity: 0.05,
-    shadowRadius: 6,
-    elevation: 2,
+    borderWidth: 1,
+    borderColor: "#6B72801A",
   },
 
   avatar: {
-    width: 60,
-    height: 60,
-    borderRadius: 30,
-    marginRight: 14,
+    width: 40,
+    height: 40,
+    borderRadius: 22,
+    resizeMode: "cover",
   },
 
   content: {
     flex: 1,
     justifyContent: "space-between",
+    marginLeft: 12,
   },
 
   topRow: {
@@ -95,10 +84,14 @@ const styles = StyleSheet.create({
 
   name: {
     flex: 1,
+    fontFamily: "SF Pro",
+    fontWeight: "400",
     fontSize: 16,
-    fontWeight: "700",
+    lineHeight: 16,
+    letterSpacing: 0.16,
     color: "#111827",
     marginRight: 8,
+    marginBottom:3
   },
 
   statusDot: {
@@ -108,31 +101,35 @@ const styles = StyleSheet.create({
   },
 
   message: {
-    fontSize: 13,
-    color: "#6B7280",
-    lineHeight: 20,
+    fontFamily: "SF Pro",
+    fontWeight: "400",
+    fontSize: 12,
+    lineHeight: 13,
+    letterSpacing: 0,
+    textAlign: "justify",
+    color: "#AEAEB2",
     marginTop: 6,
   },
 
-//   time: {
-//     marginTop: 10,
-//     fontSize: 12,
-//     color: "#9CA3AF",
-//     fontWeight: "500",
-//     width:"100%",
-//     borderWidth:2,
-//     display:"flex",
-//     justifyContent:"flex-end"
-//   },
+  //   time: {
+  //     marginTop: 10,
+  //     fontSize: 12,
+  //     color: "#9CA3AF",
+  //     fontWeight: "500",
+  //     width:"100%",
+  //     borderWidth:2,
+  //     display:"flex",
+  //     justifyContent:"flex-end"
+  //   },
   timeRow: {
-  width: "100%",
-  alignItems: "flex-end",
-},
+    width: "100%",
+    alignItems: "flex-end",
+  },
 
-time: {
-  marginTop: 10,
-  fontSize: 12,
-  color: "#9CA3AF",
-  fontWeight: "500",
-}
+  time: {
+    marginTop: 10,
+    fontSize: 12,
+    color: "#9CA3AF",
+    fontWeight: "500",
+  },
 });

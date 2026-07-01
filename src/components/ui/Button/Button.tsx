@@ -1,4 +1,3 @@
-import React from "react";
 import {
   TouchableOpacity,
   Text,
@@ -25,10 +24,7 @@ const Button = ({
   return (
     <TouchableOpacity
       activeOpacity={0.8}
-      style={[
-        styles.button,
-        disabled && styles.disabled,
-      ]}
+      style={[styles.button, disabled && styles.disabled]}
       onPress={onPress}
       disabled={disabled || loading}
     >

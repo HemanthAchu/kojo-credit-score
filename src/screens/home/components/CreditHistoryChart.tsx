@@ -69,8 +69,11 @@ const styles = StyleSheet.create({
   },
 
   title: {
-    fontSize: 18,
+    fontFamily: "Noto Sans",
     fontWeight: "700",
+    fontSize: 16,
+    lineHeight: 24,
+    letterSpacing: 0,
     color: "#111827",
     marginBottom: 12,
     marginLeft: 4,

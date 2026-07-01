@@ -34,16 +34,16 @@ const OnboardingScreen = ({ navigation }: Props) => {
         <View style={styles.footer}>
           <View style={{ flex: 1, borderWidth: 1, borderColor: "#ffff" }} />
 
-<View style={styles.nextBorder}>
-          <TouchableOpacity
-            style={styles.nextButton}
-            activeOpacity={0.8}
-            onPress={() => navigation.navigate("Login")}
-          >
-            <Ionicons name="arrow-forward" size={26} color="#fff" />
-          </TouchableOpacity>
+          <View style={styles.nextBorder}>
+            <TouchableOpacity
+              style={styles.nextButton}
+              activeOpacity={0.8}
+              onPress={() => navigation.navigate("Login")}
+            >
+              <Ionicons name="arrow-forward" size={26} color="#fff" />
+            </TouchableOpacity>
+          </View>
         </View>
-      </View>
       </View>
     </View>
   );

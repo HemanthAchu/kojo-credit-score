@@ -34,6 +34,15 @@ const messageSections = [
         status: "#FF9500",
         image: require("../../assets/images/avatar/avatar2.jpg"),
       },
+      {
+        id: "3",
+        name: "Basic Financial Support",
+        message:
+          "Payment recorded successfully. A confirmation email and SMS are on the way.",
+        time: "2day ago",
+        status: "#FF9500",
+        image: require("../../assets/images/avatar/avatar3.jpg"),
+      },
     ],
   },
   {
@@ -42,8 +51,7 @@ const messageSections = [
       {
         id: "3",
         name: "Nova Finance Group",
-        message:
-          "Your payment went through! We've sent a receipt to your email.",
+        message: "Your payment went through! We've sent a ",
         time: "1 week ago",
         status: "#4CD964",
         image: require("../../assets/images/avatar/avatar4.jpg"),
@@ -57,14 +65,11 @@ const MessageScreen = () => {
     <SafeAreaView style={styles.container}>
       <MessageHeader />
 
-      {/* FULL WHITE CARD (SEARCH + LIST) */}
       <View style={styles.cardContainer}>
-        {/* SEARCH */}
         <View style={styles.searchBox}>
           <SearchBar />
         </View>
 
-        {/* LIST */}
         <SectionList
           sections={messageSections}
           keyExtractor={(item) => item.id}
@@ -91,7 +96,6 @@ const MessageScreen = () => {
         />
       </View>
 
-      {/* FLOAT BUTTON */}
       <TouchableOpacity style={styles.chatButton}>
         <Text style={styles.chatButtonText}>Start a new chat</Text>
       </TouchableOpacity>
@@ -109,28 +113,28 @@ const styles = StyleSheet.create({
     paddingTop: 50,
   },
 
-  /* FULL CARD */
   cardContainer: {
     flex: 1,
     backgroundColor: "#FFFFFF",
     marginTop: 10,
-    borderTopLeftRadius: 18,
-    borderTopRightRadius: 18,
+    borderTopLeftRadius: 28,
+    borderTopRightRadius: 28,
     paddingHorizontal: 12,
     paddingTop: 10,
   },
 
-  /* SEARCH AREA */
   searchBox: {
-    marginBottom: 10,
+    marginTop: 20,
+    height: 48,
+    justifyContent: "center",
+    alignItems: "center",
+    marginBottom: -10,
   },
 
-  /* LIST */
   listContent: {
     paddingBottom: 100,
   },
 
-  /* SECTION HEADER */
   sectionHeader: {
     width: "100%",
     flexDirection: "row",
@@ -142,7 +146,7 @@ const styles = StyleSheet.create({
 
   sectionTitle: {
     fontSize: 15,
-    fontWeight: "700",
+    fontWeight: "500",
     color: "#111827",
   },
 
@@ -152,27 +156,17 @@ const styles = StyleSheet.create({
     fontWeight: "500",
   },
 
-  /* BUTTON */
   chatButton: {
     position: "absolute",
-
     left: 16,
     right: 16,
-
     bottom: 95,
-
     height: 54,
     backgroundColor: "#4A6CF7",
-
     borderRadius: 14,
-
     justifyContent: "center",
     alignItems: "center",
-
-    // Android shadow
     elevation: 10,
-
-    // iOS shadow
     shadowColor: "#4A6CF7",
     shadowOpacity: 0.25,
     shadowRadius: 10,

@@ -68,11 +68,12 @@ const styles = StyleSheet.create({
     marginBottom: 8,
   },
 
-  actionText: {
-    textAlign: "center",
-    fontSize: 10,
-    fontWeight: "600",
-    color: "#75829d",
-    lineHeight: 12,
-  },
+actionText: {
+  fontFamily: "Poppins",
+  fontWeight: "400",
+  fontSize: 12,
+  lineHeight: 16,
+  color: "#75829d",
+  textAlign: "center",
+},
 });

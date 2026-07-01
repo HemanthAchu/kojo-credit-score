@@ -1,16 +1,6 @@
 import React, { useState } from "react";
-import {
-  View,
-  Text,
-  TextInput,
-  TouchableOpacity,
-} from "react-native";
-import {
-  Controller,
-  Control,
-  FieldValues,
-  Path,
-} from "react-hook-form";
+import { View, Text, TextInput, TouchableOpacity } from "react-native";
+import { Controller, Control, FieldValues, Path } from "react-hook-form";
 
 import CountryPicker, {
   Country,
@@ -34,8 +24,7 @@ const PhoneInput = <T extends FieldValues>({
   control,
   placeholder,
 }: PhoneInputProps<T>) => {
-  const [countryCode, setCountryCode] =
-    useState<CountryCode>("IN");
+  const [countryCode, setCountryCode] = useState<CountryCode>("IN");
 
   const [callingCode, setCallingCode] = useState("91");
 
@@ -60,30 +49,24 @@ const PhoneInput = <T extends FieldValues>({
 
       <View style={styles.inputContainer}>
         {/* Country Picker */}
-     <TouchableOpacity
-  style={styles.countryButton}
-  onPress={() => setVisible(true)}
->
-  <CountryPicker
-    visible={visible}
-    withFilter
-    withFlag
-    withCallingCode
-    withEmoji
-    withModal
-    countryCode={countryCode}
-    onClose={() => setVisible(false)}
-    onSelect={onSelect}
-  />
+        <TouchableOpacity
+          style={styles.countryButton}
+          onPress={() => setVisible(true)}
+        >
+          <CountryPicker
+            visible={visible}
+            withFilter
+            withFlag
+            withCallingCode
+            withEmoji
+            withModal
+            countryCode={countryCode}
+            onClose={() => setVisible(false)}
+            onSelect={onSelect}
+          />
 
-
-
-  <Ionicons
-    name="chevron-down"
-    size={16}
-    color="#666"
-  />
-</TouchableOpacity>
+          <Ionicons name="chevron-down" size={16} color="#666" />
+        </TouchableOpacity>
 
         {/* Phone */}
         <Controller
@@ -96,8 +79,8 @@ const PhoneInput = <T extends FieldValues>({
               keyboardType="phone-pad"
               onChangeText={onChange}
               style={styles.input}
-              placeholderTextColor="#D1D5DB"
-              
+              placeholderTextColor="#6E6E6E73"
+            
             />
           )}
         />

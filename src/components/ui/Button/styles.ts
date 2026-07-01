@@ -3,7 +3,8 @@ import { Colors, Radius, Spacing, Typography } from "../../../theme";
 
 const styles = StyleSheet.create({
   button: {
-    backgroundColor: Colors.primary,
+    height:
+50,    backgroundColor: Colors.primary,
     paddingVertical: Spacing.md,
     borderRadius: Radius.md,
     alignItems: "center",

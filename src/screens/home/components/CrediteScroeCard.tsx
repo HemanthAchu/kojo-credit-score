@@ -89,35 +89,38 @@ const styles = StyleSheet.create({
 
   centerContent: {
     position: "absolute",
-    top: 82,
+    top: 72,
     alignItems: "center",
   },
 
   good: {
-    fontSize: 16,
+    fontFamily: "DM Sans",
+    fontWeight: "400",
+    fontSize: 14,
+    lineHeight: 25,
+    letterSpacing: 0,
+    textAlign: "center",
     color: "#6B7280",
-    fontWeight: "500",
-    margin: 0,
-    padding: 0,
-    lineHeight: 18,
   },
 
   score: {
-    fontSize: 54,
-    fontWeight: "800",
+    fontFamily: "DM Sans",
+    fontWeight: "700",
+    fontSize: 48,
+    lineHeight: 48,
+    letterSpacing: 0,
+    textAlign: "center",
     color: "#232340",
-    margin: 0,
-    padding: 0,
-    lineHeight: 56,
   },
 
   plus: {
-    fontSize: 16,
-    fontWeight: "700",
-    color: "#22C55E",
-    margin: 0,
-    padding: 0,
-    lineHeight: 18,
+    fontFamily: "DM Sans",
+    fontWeight: "400",
+    fontSize: 14,
+    lineHeight: 20,
+    letterSpacing: 0,
+    textAlign: "center",
+    color: "#34C759",
   },
   bottom: {
     marginTop: -8,
@@ -130,6 +133,7 @@ const styles = StyleSheet.create({
     fontSize: 18,
     fontWeight: "500",
     color: "#444",
+    lineHeight: 20,
   },
 
   updateContainer: {
@@ -145,7 +149,12 @@ const styles = StyleSheet.create({
   },
 
   updateText: {
-    fontSize: 13,
+    fontFamily: "DM Sans",
+    fontWeight: "400",
+    fontSize: 14,
+    lineHeight: 20,
+    letterSpacing: 0,
+    textAlign: "center",
     color: "#9CA3AF",
   },
 });

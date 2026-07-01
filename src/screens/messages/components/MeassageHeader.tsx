@@ -14,7 +14,7 @@ const MessageHeader = () => {
       <TouchableOpacity style={styles.iconButton}>
         <Ionicons
           name="chevron-back"
-          size={22}
+          size={24}
           color="#111827"
         />
       </TouchableOpacity>
@@ -22,11 +22,11 @@ const MessageHeader = () => {
       {/* Title */}
       <Text style={styles.title}>Messages</Text>
 
-      {/* Next Button */}
+      {/* Forward Button */}
       <TouchableOpacity style={styles.iconButton}>
         <Ionicons
           name="chevron-forward"
-          size={22}
+          size={24}
           color="#111827"
         />
       </TouchableOpacity>
@@ -40,14 +40,14 @@ const styles = StyleSheet.create({
   container: {
     flexDirection: "row",
     alignItems: "center",
-    justifyContent: "space-between",
+    paddingHorizontal: 16,
     marginBottom: 20,
-        paddingHorizontal: 16,
+    marginTop: 10,
   },
 
   iconButton: {
-    width: 42,
-    height: 42,
+    width: 41,
+    height: 41,
     borderRadius: 12,
     backgroundColor: "#FFFFFF",
     justifyContent: "center",
@@ -65,10 +65,14 @@ const styles = StyleSheet.create({
 
   title: {
     flex: 1,
-    textAlign: "center",
-    fontSize: 22,
-    fontWeight: "700",
+    textAlign: "left",
+    fontFamily: "SF Pro",
+    fontWeight: "700", // Figma 590 ≈ 600
+    fontSize: 23,
+    lineHeight: 24,
+    letterSpacing: 0.24,
     color: "#111827",
     marginHorizontal: 12,
+    paddingLeft:15
   },
 });

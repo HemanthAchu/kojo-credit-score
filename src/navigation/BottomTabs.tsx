@@ -24,7 +24,6 @@ const BottomTabs = () => {
       screenOptions={({ route }) => ({
         headerShown: false,
         tabBarShowLabel: false,
-
         tabBarStyle: styles.tabBar,
 
         tabBarIcon: ({ focused }) => {
@@ -32,50 +31,43 @@ const BottomTabs = () => {
 
           return (
             <View style={styles.iconContainer}>
-              <Image
-                source={icons[route.name as keyof typeof icons]}
-                resizeMode="contain"
-                style={[
-                  isProfile ? styles.profileIcon : styles.icon,
-                  isProfile
-                    ? focused && styles.activeProfile
-                    : {
-                        tintColor: focused ? "#4A6CF7" : "#8E8E93",
-                      },
-                ]}
-              />
-
-              {focused && (
-                <Text style={styles.label}>
-                  {route.name}
-                </Text>
+              {isProfile ? (
+                <View
+                  style={[
+                    styles.profileOuter,
+                    focused && styles.profileOuterActive,
+                  ]}
+                >
+                  <Image
+                    source={icons.Profile}
+                    resizeMode="cover"
+                    style={styles.profileIcon}
+                  />
+                </View>
+              ) : (
+                <Image
+                  source={icons[route.name as keyof typeof icons]}
+                  resizeMode="contain"
+                  style={[
+                    styles.icon,
+                    {
+                      tintColor: focused ? "#4A6CF7" : "#8E8E93",
+                    },
+                  ]}
+                />
               )}
+
+              {focused && <Text style={styles.label}>{route.name}</Text>}
             </View>
           );
         },
       })}
     >
       <Tab.Screen name="Home" component={HomeScreen} />
-
-      <Tab.Screen
-        name="Messages"
-        component={MessagesScreen}
-      />
-
-      <Tab.Screen
-        name="History"
-        component={HistoryScreen}
-      />
-
-      <Tab.Screen
-        name="Wallet"
-        component={WalletScreen}
-      />
-
-      <Tab.Screen
-        name="Profile"
-        component={ProfileScreen}
-      />
+      <Tab.Screen name="Messages" component={MessagesScreen} />
+      <Tab.Screen name="History" component={HistoryScreen} />
+      <Tab.Screen name="Wallet" component={WalletScreen} />
+      <Tab.Screen name="Profile" component={ProfileScreen} />
     </Tab.Navigator>
   );
 };
@@ -89,22 +81,35 @@ const styles = StyleSheet.create({
     borderTopWidth: 0,
     backgroundColor: "#FFFFFF",
     elevation: 10,
-
     paddingTop: 8,
     paddingBottom: 8,
-
-    borderTopLeftRadius: 25,
-    borderTopRightRadius: 25,
+    borderRadius: 55,
   },
 
   iconContainer: {
     alignItems: "center",
     justifyContent: "center",
+    width: 60,
   },
 
   icon: {
     width: 24,
     height: 24,
+  },
+
+  profileOuter: {
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    justifyContent: "center",
+    alignItems: "center",
+    borderWidth: 3,
+    borderColor: "transparent",
+  },
+
+  profileOuterActive: {
+    borderColor: "#4A6CF7",
+    marginTop: 20,
   },
 
   profileIcon: {
@@ -113,14 +118,9 @@ const styles = StyleSheet.create({
     borderRadius: 19,
   },
 
-  activeProfile: {
-    borderWidth: 3,
-    borderColor: "#4A6CF7",
-  },
-
   label: {
-    width:60,
-    textAlign:"center",
+    width: 60,
+    textAlign: "center",
     marginTop: 3,
     fontSize: 11,
     fontWeight: "600",

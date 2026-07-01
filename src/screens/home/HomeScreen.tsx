@@ -20,7 +20,6 @@ const HomeScreen = () => {
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{ paddingBottom: 100 }}
       >
-        {/* Header */}
         <View style={styles.header}>
           <View>
             <Text style={styles.greeting}>Hi, Sarah</Text>
@@ -43,8 +42,6 @@ const HomeScreen = () => {
 
         <CreditHistoryChart />
       </ScrollView>
-
-      {/* Floating Action Button */}
       <TouchableOpacity style={styles.fab}>
         <Ionicons name="add" size={30} color="#fff" />
       </TouchableOpacity>
@@ -71,25 +68,32 @@ const styles = StyleSheet.create({
   },
 
   greeting: {
-    fontSize: 22,
+    fontFamily: "Inter",
     fontWeight: "700",
+    fontSize: 22,
+    lineHeight: 22,
+    letterSpacing: 0,
     color: "#111827",
   },
 
   subText: {
-    fontSize: 13,
+    fontFamily: "SF Pro",
+    fontWeight: "400",
+    fontSize: 16,
+    lineHeight: 16,
+    letterSpacing: 0,
     color: "#6B7280",
     marginTop: 4,
   },
 
   iconBtn: {
-    width: 42,
-    height: 42,
-    borderRadius: 10,
+    width: 44,
+    height: 44,
+    borderRadius: 12,
     backgroundColor: "#FFFFFF",
     justifyContent: "center",
     alignItems: "center",
-    elevation: 4,
+
     shadowColor: "#000",
     shadowOpacity: 0.08,
     shadowRadius: 6,
@@ -97,6 +101,7 @@ const styles = StyleSheet.create({
       width: 0,
       height: 2,
     },
+    elevation: 4,
   },
   bellIcon: {
     width: 22,

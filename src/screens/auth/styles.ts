@@ -12,7 +12,7 @@ const styles = StyleSheet.create({
   },
   header: {
     alignItems: "center",
-    marginBottom: 20,
+    marginTop: 30,
   },
   logo: {
     width: 280,
@@ -121,21 +121,52 @@ const styles = StyleSheet.create({
   biometricRow: {
     flexDirection: "row",
     alignItems: "center",
-    justifyContent: "space-between",
-    marginVertical: 15,
+    width: 158,
+    height: 24,
+    marginVertical: 10,
   },
 
   biometricText: {
-    flex: 1,
-    marginLeft: 10,
+    marginLeft: 8, 
+    fontSize: 12,
+    fontWeight: "500",
+    color: "#717275",
   },
+keepRow: {
+  flexDirection: "row",
+  justifyContent: "space-between",
+  marginTop: 15,
+  alignItems: "center",
+},
 
-  keepRow: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    marginTop: 15,
-    alignItems: "center",
-  },
+textStyle: {
+  fontFamily: "SF Pro",
+  fontWeight: "400",
+  fontSize: 13,
+  lineHeight: 13, 
+  letterSpacing: 0.13, 
+  color: "#6E6E6E", 
+  opacity: 1,
+  width: 116,
+  height: 16,
+},
+signupText: {
+  fontFamily: "SF Pro",
+  fontWeight: "400",
+  fontSize: 13,
+  lineHeight: 13,
+  letterSpacing: 0.13,
+  color: "#6E6E6E",
+},
+
+signupLink: {
+  fontFamily: "SF Pro",
+  fontWeight: "500", 
+  fontSize: 16,
+  lineHeight: 16,
+  letterSpacing: 0.16,
+  color: "#4A6CF7",
+},
 });
 
 export default styles;

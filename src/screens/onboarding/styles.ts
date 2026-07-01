@@ -33,7 +33,7 @@ const styles = StyleSheet.create({
     letterSpacing: 0,
     fontFamily: "SF Pro Display",
     color: "#111",
-    marginBottom:14
+    marginBottom: 14,
   },
 
   description: {

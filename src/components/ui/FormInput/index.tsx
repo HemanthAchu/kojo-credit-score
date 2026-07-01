@@ -32,7 +32,8 @@ const FormInput = <T extends FieldValues>({
             value={value}
             onChangeText={onChange}
             style={styles.input}
-            placeholderTextColor="#D1D5DB"
+            placeholderTextColor="#6E6E6E73"
+            
           />
         )}
       />

@@ -6,10 +6,13 @@ export default StyleSheet.create({
   },
 
   label: {
-    fontSize: 15,
-    fontWeight: "600",
-    color: "#1E293B",
+    fontSize: 16,
+    fontWeight: "400",
+    color: "#1F2937",
     marginBottom: 8,
+    lineHeight: 16,
+    letterSpacing: 0.16,
+    fontFamily: "SF Pro",
   },
 
   required: {
@@ -17,12 +20,16 @@ export default StyleSheet.create({
   },
 
   input: {
-    height: 46,
+    height: 50,
     borderWidth: 1,
-    borderRadius: 12,
-    paddingHorizontal: 16,
+    borderRadius: 16,
+
+    paddingRight: 20,
+
+    paddingLeft: 20,
     backgroundColor: "#fff",
-    fontSize: 16,
+     fontSize: 14,
     borderColor: "#D1D5DB",
+    color: "#111827",
   },
 });

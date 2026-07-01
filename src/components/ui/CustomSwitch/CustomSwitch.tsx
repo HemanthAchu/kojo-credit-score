@@ -24,10 +24,7 @@ const CustomSwitch = ({ value, onValueChange }: any) => {
     <TouchableOpacity onPress={toggleSwitch} activeOpacity={0.8}>
       <View style={[styles.track, value && styles.trackActive]}>
         <Animated.View
-          style={[
-            styles.thumb,
-            { transform: [{ translateX }] },
-          ]}
+          style={[styles.thumb, { transform: [{ translateX }] }]}
         />
       </View>
     </TouchableOpacity>
@@ -38,7 +35,7 @@ export default CustomSwitch;
 
 const styles = StyleSheet.create({
   track: {
-    width: 48,        // 👍 medium size
+    width: 43,
     height: 25,
     borderRadius: 14,
     backgroundColor: "#E5E7EB",
@@ -51,7 +48,7 @@ const styles = StyleSheet.create({
   },
 
   thumb: {
-    width: 23,        // 👍 balanced thumb
+    width: 23,
     height: 23,
     borderRadius: 11,
     backgroundColor: "#fff",

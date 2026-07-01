@@ -4,24 +4,22 @@ import Svg, { Path } from "react-native-svg";
 import { Colors } from "../../../theme";
 
 const CreditScoreCard = () => {
+
+  
   const MIN = 400;
   const MAX = 850;
   const score = 704;
-
   const gapAngle = 4;
   const STK_WIDTH = 7;
-
   const radius = 120;
   const circumference = Math.PI * radius;
-
   const milestones = [0, 0.4, 0.65, 0.85, 1.0];
   const segmentColors = ["#FF4D4F", "#FF9A2F", "#FFE600", "#B6F21C"];
-
   const progress = (score - MIN) / (MAX - MIN);
   const currentFilledLength = circumference * progress;
-
   const totalGapsLength = (gapAngle / 180) * circumference * 3;
   const usableLength = circumference - totalGapsLength;
+
 
   return (
     <View style={styles.card}>

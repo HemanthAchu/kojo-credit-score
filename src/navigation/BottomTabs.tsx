@@ -66,6 +66,7 @@ const BottomTabs = () => {
         options={{
           title: "Home",
           tabBarLabel: "Home",
+            headerShown: false,  
         }}
       />
 

@@ -1,9 +1,120 @@
-import { View, Text } from "react-native";
+import React from "react";
+import {
+  View,
+  Text,
+  StyleSheet,
+  ScrollView,
+  TouchableOpacity,
+} from "react-native";
+import { Ionicons } from "@expo/vector-icons";
 
-export default function HomeScreen() {
+import CreditHistoryChart from "./components/CreditHistoryChart";
+import QuickActions from "./components/QuickActons";
+import CreditScoreCard from "./components/CrediteScroeCard";
+
+const HomeScreen = () => {
   return (
-    <View>
-      <Text>Home Screen</Text>
+    <View style={styles.container}>
+      <ScrollView
+        showsVerticalScrollIndicator={false}
+        contentContainerStyle={{ paddingBottom: 100 }}
+      >
+        {/* Header */}
+        <View style={styles.header}>
+          <View>
+            <Text style={styles.greeting}>Hi, Sarah 👋</Text>
+            <Text style={styles.subText}>
+              Your credit is in excellent shape!
+            </Text>
+          </View>
+
+          <TouchableOpacity style={styles.iconBtn}>
+            <Ionicons
+              name="notifications-outline"
+              size={22}
+              color="#111827"
+            />
+          </TouchableOpacity>
+        </View>
+
+        <CreditScoreCard />
+
+        <QuickActions />
+
+        <CreditHistoryChart />
+      </ScrollView>
+
+      {/* Floating Action Button */}
+      <TouchableOpacity style={styles.fab}>
+        <Ionicons name="add" size={30} color="#fff" />
+      </TouchableOpacity>
     </View>
   );
-}
+};
+
+export default HomeScreen;
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#F7F9FC",
+    paddingHorizontal: 16,
+    paddingTop: 50,
+  },
+
+  header: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    marginBottom: 20,
+  },
+
+  greeting: {
+    fontSize: 22,
+    fontWeight: "700",
+    color: "#111827",
+  },
+
+  subText: {
+    fontSize: 13,
+    color: "#6B7280",
+    marginTop: 4,
+  },
+
+  iconBtn: {
+    width: 42,
+    height: 42,
+    borderRadius: 21,
+    backgroundColor: "#FFFFFF",
+    justifyContent: "center",
+    alignItems: "center",
+    elevation: 4,
+    shadowColor: "#000",
+    shadowOpacity: 0.08,
+    shadowRadius: 6,
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+  },
+
+  fab: {
+    position: "absolute",
+    right: 20,
+    bottom: 25,
+    width: 60,
+    height: 60,
+    borderRadius: 30,
+    backgroundColor: "#4A6CF7",
+    justifyContent: "center",
+    alignItems: "center",
+    elevation: 10,
+    shadowColor: "#4A6CF7",
+    shadowOpacity: 0.35,
+    shadowRadius: 8,
+    shadowOffset: {
+      width: 0,
+      height: 5,
+    },
+  },
+});

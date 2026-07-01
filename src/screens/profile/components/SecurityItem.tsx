@@ -28,7 +28,7 @@ const SecurityItem = ({
         <Text style={styles.title}>{title}</Text>
         <Text style={styles.subtitle}>{subtitle}</Text>
       </View>
-      <View style={{ transform: [{ scaleX: 1.4 }, { scaleY: 1.4 }] }}>
+      <View style={{ transform: [{ scaleX: 1.2 }, { scaleY: 1.2 }] }}>
         <CustomSwitch value={value} onValueChange={onValueChange} />
       </View>
     </View>

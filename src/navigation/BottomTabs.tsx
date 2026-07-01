@@ -5,7 +5,7 @@ import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import HomeScreen from "../screens/home/HomeScreen";
 import MessagesScreen from "../screens/messages/MessagesScreen";
 import ProfileScreen from "../screens/profile/ProfileScreen";
-// test screen
+// test
 import HistoryScreen from "../screens/messages/MessagesScreen";
 import WalletScreen from "../screens/messages/MessagesScreen";
 import { Colors } from "../theme";
@@ -27,39 +27,47 @@ const BottomTabs = () => {
         headerShown: false,
         tabBarShowLabel: false,
         tabBarStyle: styles.tabBar,
-
         tabBarIcon: ({ focused }) => {
           const isProfile = route.name === "Profile";
-
           return (
             <View style={styles.iconContainer}>
-              {isProfile ? (
-                <View
-                  style={[
-                    styles.profileOuter,
-                    focused && styles.profileOuterActive,
-                  ]}
-                >
+              {!isProfile && (
+                <>
                   <Image
-                    source={icons.Profile}
-                    resizeMode="cover"
-                    style={styles.profileIcon}
+                    source={icons[route.name as keyof typeof icons]}
+                    resizeMode="contain"
+                    style={[
+                      styles.icon,
+                      {
+                        tintColor: focused ? Colors.primary : Colors.gray,
+                      },
+                    ]}
                   />
-                </View>
-              ) : (
-                <Image
-                  source={icons[route.name as keyof typeof icons]}
-                  resizeMode="contain"
-                  style={[
-                    styles.icon,
-                    {
-                      tintColor: focused ? Colors.primary : Colors.gray,
-                    },
-                  ]}
-                />
+
+                  {focused && <Text style={styles.label}>{route.name}</Text>}
+                </>
               )}
 
-              {focused && <Text style={styles.label}>{route.name}</Text>}
+              {isProfile && (
+                <View style={styles.profileWrapper}>
+                  <View
+                    style={[
+                      styles.profileOuter,
+                      focused && styles.profileOuterActive,
+                    ]}
+                  >
+                    <Image
+                      source={icons.Profile}
+                      resizeMode="cover"
+                      style={styles.profileIcon}
+                    />
+                  </View>
+
+                  {focused && !isProfile && (
+                    <Text style={styles.label}>{route.name}</Text>
+                  )}
+                </View>
+              )}
             </View>
           );
         },
@@ -79,19 +87,29 @@ export default BottomTabs;
 const styles = StyleSheet.create({
   tabBar: {
     position: "absolute",
-    height: 78,
-    borderTopWidth: 0,
+    left: 10,
+    right: 10,
+    bottom: 10,
+    height: 62,
     backgroundColor: Colors.white,
-    elevation: 10,
+    borderRadius: 28,
+    borderTopWidth: 0,
+    elevation: 12,
+    shadowColor: "#000",
+    shadowOpacity: 0.08,
+    shadowOffset: { width: 0, height: 10 },
+    shadowRadius: 12,
+
+    paddingBottom: 10,
     paddingTop: 8,
-    paddingBottom: 8,
-    borderRadius: 55,
+
+    flexDirection: "row",
   },
 
   iconContainer: {
     alignItems: "center",
     justifyContent: "center",
-    width: 60,
+    width: 70,
   },
 
   icon: {
@@ -99,33 +117,37 @@ const styles = StyleSheet.create({
     height: 24,
   },
 
+  label: {
+    marginTop: 4,
+    fontSize: 11,
+    fontWeight: "600",
+    color: Colors.primary,
+    textAlign: "center",
+  },
+
+  profileWrapper: {
+    alignItems: "center",
+    justifyContent: "center",
+  },
+
   profileOuter: {
-    width: 44,
-    height: 44,
-    borderRadius: 22,
+    width: 46,
+    height: 46,
+    borderRadius: 23,
     justifyContent: "center",
     alignItems: "center",
-    borderWidth: 3,
+    borderWidth: 2,
     borderColor: "transparent",
+    backgroundColor: "transparent",
   },
 
   profileOuterActive: {
     borderColor: Colors.primary,
-    marginTop: 20,
   },
 
   profileIcon: {
     width: 38,
     height: 38,
     borderRadius: 19,
-  },
-
-  label: {
-    width: 60,
-    textAlign: "center",
-    marginTop: 3,
-    fontSize: 11,
-    fontWeight: "600",
-    color: Colors.primary,
   },
 });

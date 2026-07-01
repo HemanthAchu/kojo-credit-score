@@ -4,7 +4,7 @@ import { Colors, Radius, Spacing, Typography } from "../../../theme";
 const styles = StyleSheet.create({
   button: {
     height:
-50,    backgroundColor: Colors.primary,
+46,    backgroundColor: Colors.primary,
     paddingVertical: Spacing.md,
     borderRadius: Radius.md,
     alignItems: "center",
@@ -15,6 +15,7 @@ const styles = StyleSheet.create({
     color: Colors.white,
     fontSize: Typography.body,
     fontWeight: "600",
+    height:26
   },
 
   disabled: {

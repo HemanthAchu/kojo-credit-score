@@ -1,5 +1,5 @@
 import { StyleSheet } from "react-native";
-import { Colors } from "../../theme";
+import { Colors } from "../../../theme";
 
 const styles = StyleSheet.create({
   container: {
@@ -20,8 +20,8 @@ const styles = StyleSheet.create({
     height: 140,
   },
   subtitle: {
-    fontSize: 18,
-    fontWeight: "600",
+    fontSize: 23,
+    fontWeight: "400",
     color: Colors.primary,
     marginTop: 8,
     textAlign: "center",
@@ -125,12 +125,13 @@ const styles = StyleSheet.create({
     width: 158,
     height: 24,
     marginVertical: 10,
+    marginBottom:35
   },
 
   biometricText: {
     marginLeft: 8,
-    fontSize: 12,
-    fontWeight: "500",
+    fontSize: 14,
+    fontWeight: "300",
     color: Colors.gray,
   },
   keepRow: {
@@ -167,6 +168,8 @@ const styles = StyleSheet.create({
     lineHeight: 16,
     letterSpacing: 0.16,
     color: Colors.primary,
+    height:20,
+    paddingLeft:4
   },
 });
 

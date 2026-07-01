@@ -2,7 +2,8 @@ import { StyleSheet } from "react-native";
 
 export default StyleSheet.create({
   container: {
-    marginBottom: 6,
+    marginBottom: 10,
+    
   },
 
   label: {

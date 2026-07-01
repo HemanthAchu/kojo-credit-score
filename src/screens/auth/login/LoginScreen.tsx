@@ -11,11 +11,11 @@ import { Ionicons } from "@expo/vector-icons";
 import { useForm } from "react-hook-form";
 
 import styles from "./styles";
-import Button from "../../components/ui/Button/Button";
-import FormInput from "../../components/ui/FormInput";
-import PhoneInput from "../../components/ui/PhoneInput/PhoneInput";
-import CustomSwitch from "../../components/ui/CustomSwitch/CustomSwitch";
-import { Colors } from "../../theme";
+import Button from "../../../components/ui/Button/Button";
+import FormInput from "../../../components/ui/FormInput";
+import PhoneInput from "../../../components/ui/PhoneInput/PhoneInput";
+import CustomSwitch from "../../../components/ui/CustomSwitch/CustomSwitch";
+import { Colors } from "../../../theme";
 
 type LoginFormData = {
   phone: string;
@@ -27,8 +27,9 @@ type LoginFormData = {
 const LoginScreen = ({ navigation }: any) => {
   const [biometric, setBiometric] = useState(false);
   const [keepLoggedIn, setKeepLoggedIn] = useState(false);
+  const [loading, setLoading] = useState(false);
 
-  const { control, handleSubmit } = useForm<LoginFormData>({
+  const { control } = useForm<LoginFormData>({
     defaultValues: {
       phone: "",
       firstName: "",
@@ -37,14 +38,13 @@ const LoginScreen = ({ navigation }: any) => {
     },
   });
 
-  const onSubmit = (data: LoginFormData) => {
-    console.log("Form Data:", {
-      ...data,
-      biometric,
-      keepLoggedIn,
-    });
+  const onLogin = () => {
+    setLoading(true);
 
-    // navigation.navigate("Home");
+    setTimeout(() => {
+      setLoading(false);
+      navigation.navigate("MainTabs");
+    }, 1000);
   };
 
   return (
@@ -52,7 +52,7 @@ const LoginScreen = ({ navigation }: any) => {
       <ScrollView contentContainerStyle={styles.inner}>
         <View style={styles.header}>
           <Image
-            source={require("../../assets/images/kojo.png")}
+            source={require("../../../assets/images/kojo.png")}
             style={styles.logo}
             resizeMode="contain"
           />
@@ -101,12 +101,24 @@ const LoginScreen = ({ navigation }: any) => {
 
         <Button
           title="Log In"
-          onPress={() => navigation.navigate("MainTabs")}
+          onPress={onLogin}
+          loading={loading}
+          disabled={loading}
         />
 
         <View style={styles.keepRow}>
           <Text style={styles.textStyle}>Keep me logged in</Text>
-          <CustomSwitch value={keepLoggedIn} onValueChange={setKeepLoggedIn} />
+          <View
+            style={{
+              transform: [{ scaleX: 1.2 }, { scaleY: 1.2 }],
+              paddingRight: 5,
+            }}
+          >
+            <CustomSwitch
+              value={keepLoggedIn}
+              onValueChange={setKeepLoggedIn}
+            />
+          </View>
         </View>
 
         <TouchableOpacity
@@ -114,7 +126,7 @@ const LoginScreen = ({ navigation }: any) => {
           onPress={() => navigation.navigate("Signup")}
         >
           <View style={[styles.keepRow, { justifyContent: "center" }]}>
-            <Text style={styles.signupText}>Don't have an account? </Text>
+            <Text style={styles.signupText}>Don't have an account ?</Text>
 
             <TouchableOpacity onPress={() => navigation.navigate("SignUp")}>
               <Text style={styles.signupLink}>Sign Up</Text>

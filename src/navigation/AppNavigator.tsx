@@ -3,7 +3,7 @@ import { NavigationContainer } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 
 import OnboardingScreen from "../screens/onboarding/OnboardingScreen";
-import LoginScreen from "../screens/auth/LoginScreen";
+import LoginScreen from "../screens/auth/login/LoginScreen";
 import BottomTabs from "./BottomTabs";
 
 export type RootStackParamList = {

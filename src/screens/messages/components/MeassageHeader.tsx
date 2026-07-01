@@ -42,6 +42,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between",
     marginBottom: 20,
+        paddingHorizontal: 16,
   },
 
   iconButton: {

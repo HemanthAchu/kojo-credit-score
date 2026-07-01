@@ -1,9 +1,9 @@
 import React from "react";
-import { View, Text, StyleSheet, Switch } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { View, Text, StyleSheet, Image } from "react-native";
+import CustomSwitch from "../../../components/ui/CustomSwitch/CustomSwitch";
 
 interface SecurityItemProps {
-  icon: keyof typeof Ionicons.glyphMap;
+  icon: any; // 👈 image source
   title: string;
   subtitle: string;
   value: boolean;
@@ -17,43 +17,24 @@ const SecurityItem = ({
   subtitle,
   value,
   onValueChange,
-  isLast = false,
 }: SecurityItemProps) => {
   return (
-    <View
-      style={[
-        styles.container,
-        !isLast && styles.borderBottom,
-      ]}
-    >
-      {/* Left Icon */}
+    <View style={styles.container}>
+      {/* Left Image Icon */}
       <View style={styles.iconContainer}>
-        <Ionicons
-          name={icon}
-          size={20}
-          color="#4A6CF7"
-        />
+        <Image source={icon} style={styles.icon} />
       </View>
 
       {/* Text Content */}
       <View style={styles.content}>
         <Text style={styles.title}>{title}</Text>
-        <Text style={styles.subtitle}>
-          {subtitle}
-        </Text>
+        <Text style={styles.subtitle}>{subtitle}</Text>
       </View>
 
-      {/* Switch */}
-      <Switch
-        value={value}
-        onValueChange={onValueChange}
-        trackColor={{
-          false: "#E5E7EB",
-          true: "#4A6CF7",
-        }}
-        thumbColor="#FFFFFF"
-        ios_backgroundColor="#E5E7EB"
-      />
+      {/* Custom Switch */}
+      <View style={{ transform: [{ scaleX: 1.4 }, { scaleY: 1.4 }] }}>
+        <CustomSwitch value={value} onValueChange={onValueChange} />
+      </View>
     </View>
   );
 };
@@ -64,12 +45,7 @@ const styles = StyleSheet.create({
   container: {
     flexDirection: "row",
     alignItems: "center",
-    paddingVertical: 16,
-  },
-
-  borderBottom: {
-    borderBottomWidth: 1,
-    borderBottomColor: "#F1F5F9",
+    paddingVertical: 6,
   },
 
   iconContainer: {
@@ -80,6 +56,12 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
     marginRight: 14,
+  },
+
+  icon: {
+    width: 20,
+    height: 20,
+    resizeMode: "contain",
   },
 
   content: {

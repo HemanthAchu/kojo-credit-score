@@ -1,10 +1,5 @@
 import React from "react";
-import {
-  View,
-  Text,
-  TouchableOpacity,
-  StyleSheet,
-} from "react-native";
+import { View, Text, TouchableOpacity, StyleSheet } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { useNavigation } from "@react-navigation/native";
 
@@ -18,11 +13,7 @@ const ProfileHeader = () => {
         style={styles.iconButton}
         onPress={() => navigation.goBack()}
       >
-        <Ionicons
-          name="chevron-back"
-          size={22}
-          color="#111827"
-        />
+        <Ionicons name="chevron-back" size={22} color="#111827" />
       </TouchableOpacity>
 
       {/* Title */}
@@ -30,11 +21,7 @@ const ProfileHeader = () => {
 
       {/* Next Button */}
       <TouchableOpacity style={styles.iconButton}>
-        <Ionicons
-          name="chevron-forward"
-          size={22}
-          color="#111827"
-        />
+        <Ionicons name="chevron-forward" size={22} color="#111827" />
       </TouchableOpacity>
     </View>
   );
@@ -50,7 +37,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
     paddingTop: 55,
     paddingBottom: 20,
-    backgroundColor: "#F6F8FC",
+    backgroundColor: "#E2EAFE",
   },
 
   iconButton: {

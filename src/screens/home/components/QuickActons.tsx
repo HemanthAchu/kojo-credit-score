@@ -1,11 +1,5 @@
 import React from "react";
-import {
-  View,
-  Text,
-  TouchableOpacity,
-  Image,
-  StyleSheet,
-} from "react-native";
+import { View, Text, TouchableOpacity, Image, StyleSheet } from "react-native";
 
 const actions = [
   {
@@ -53,16 +47,7 @@ const styles = StyleSheet.create({
     borderRadius: 18,
     paddingVertical: 18,
     paddingHorizontal: 12,
-    marginBottom: 18,
-
-    shadowColor: "#000",
-    shadowOffset: {
-      width: 0,
-      height: 2,
-    },
-    shadowOpacity: 0.06,
-    shadowRadius: 8,
-    elevation: 3,
+    marginHorizontal: 4,
   },
 
   actionsRow: {
@@ -85,9 +70,9 @@ const styles = StyleSheet.create({
 
   actionText: {
     textAlign: "center",
-    fontSize: 12,
+    fontSize: 10,
     fontWeight: "600",
-    color: "#111827",
-    lineHeight: 14,
+    color: "#75829d",
+    lineHeight: 12,
   },
 });

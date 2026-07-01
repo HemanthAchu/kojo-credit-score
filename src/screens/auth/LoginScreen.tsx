@@ -16,6 +16,7 @@ import styles from "./styles";
 import Button from "../../components/ui/Button/Button";
 import FormInput from "../../components/ui/FormInput";
 import PhoneInput from "../../components/ui/PhoneInput/PhoneInput";
+import CustomSwitch from "../../components/ui/CustomSwitch/CustomSwitch";
 
 type LoginFormData = {
   phone: string;
@@ -52,16 +53,14 @@ const LoginScreen = ({ navigation }: any) => {
     <SafeAreaView style={styles.container}>
       <ScrollView contentContainerStyle={styles.inner}>
         {/* Header */}
-   <View style={styles.header}>
-  <Image
-    source={require("../../assets/images/kojo.png")}
-    style={styles.logo}
-    resizeMode="contain"
-  />
-  <Text style={styles.subtitle}>
-    Ally in Debt
-  </Text>
-</View>
+        <View style={styles.header}>
+          <Image
+            source={require("../../assets/images/kojo.png")}
+            style={styles.logo}
+            resizeMode="contain"
+          />
+          <Text style={styles.subtitle}>Ally in Debt</Text>
+        </View>
 
         {/* Phone */}
         <PhoneInput<LoginFormData>
@@ -77,7 +76,6 @@ const LoginScreen = ({ navigation }: any) => {
           name="firstName"
           control={control}
           placeholder="Enter Your First Name"
-         
         />
 
         {/* Last Name */}
@@ -116,7 +114,7 @@ const LoginScreen = ({ navigation }: any) => {
         {/* Keep Logged In */}
         <View style={styles.keepRow}>
           <Text>Keep me logged in</Text>
-          <Switch value={keepLoggedIn} onValueChange={setKeepLoggedIn} />
+          <CustomSwitch  value={keepLoggedIn} onValueChange={setKeepLoggedIn} />
         </View>
 
         {/* Signup */}

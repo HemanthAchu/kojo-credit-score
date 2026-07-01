@@ -5,6 +5,7 @@ import {
   StyleSheet,
   ScrollView,
   TouchableOpacity,
+  Image,
 } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 
@@ -22,14 +23,17 @@ const HomeScreen = () => {
         {/* Header */}
         <View style={styles.header}>
           <View>
-            <Text style={styles.greeting}>Hi, Sarah 👋</Text>
+            <Text style={styles.greeting}>Hi, Sarah</Text>
             <Text style={styles.subText}>
               Your credit is in excellent shape!
             </Text>
           </View>
 
           <TouchableOpacity style={styles.iconBtn}>
-            <Ionicons name="notifications-outline" size={22} color="#111827" />
+            <Image
+              source={require("../../assets/images/icons/bell.png")}
+              style={styles.bellIcon}
+            />
           </TouchableOpacity>
         </View>
 
@@ -53,8 +57,8 @@ export default HomeScreen;
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#F7F9FC",
-    paddingHorizontal: 16,
+    backgroundColor: "#E2EAFE",
+    paddingHorizontal: 12,
     paddingTop: 50,
   },
 
@@ -63,6 +67,7 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
     alignItems: "center",
     marginBottom: 20,
+    paddingHorizontal: 4,
   },
 
   greeting: {
@@ -80,7 +85,7 @@ const styles = StyleSheet.create({
   iconBtn: {
     width: 42,
     height: 42,
-    borderRadius: 21,
+    borderRadius: 10,
     backgroundColor: "#FFFFFF",
     justifyContent: "center",
     alignItems: "center",
@@ -93,11 +98,15 @@ const styles = StyleSheet.create({
       height: 2,
     },
   },
-
+  bellIcon: {
+    width: 22,
+    height: 22,
+    resizeMode: "contain",
+  },
   fab: {
     position: "absolute",
     right: 20,
-    bottom: 25,
+    bottom: 95,
     width: 60,
     height: 60,
     borderRadius: 30,

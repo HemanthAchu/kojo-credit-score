@@ -1,14 +1,7 @@
 import React, { useState } from "react";
-import {
-  SafeAreaView,
-  ScrollView,
-  StyleSheet,
-  View,
-  Text,
-} from "react-native";
+import { SafeAreaView, ScrollView, StyleSheet, View, Text } from "react-native";
 
 import ProfileHeader from "./components/ProfileHeader";
-
 import InfoItem from "./components/InfoItem";
 import SecurityItem from "./components/SecurityItem";
 import ProfileCard from "./components/ProfileCard";
@@ -25,57 +18,56 @@ const ProfileScreen = () => {
         showsVerticalScrollIndicator={false}
         contentContainerStyle={styles.content}
       >
-        <ProfileCard
-          name="Sarah Joe"
-          image={require("../../assets/images/avatar/profile.png")}
-        />
-
-        <View style={styles.card}>
-          <InfoItem
-            icon="mail-outline"
-            title="Email"
-            value="sample@example.com"
+        {/* SINGLE WHITE CONTAINER */}
+        <View style={styles.sheet}>
+          <ProfileCard
+            name="Sarah Joe"
+            image={require("../../assets/images/avatar/profile.png")}
           />
 
-          <InfoItem
-            icon="call-outline"
-            title="Phone"
-            value="(988) 000 - 8888"
-          />
+          <View style={styles.card}>
+            <InfoItem
+              icon={require("../../assets/images/icons/messageicon.png")}
+              title="Email"
+              value="sample@example.com"
+            />
 
-          <InfoItem
-            icon="calendar-outline"
-            title="DOB"
-            value="sample@example.com"
-            isLast
-          />
+            <InfoItem
+              icon={require("../../assets/images/icons/phone.png")}
+              title="Phone"
+              value="(988) 000 - 8888"
+            />
+
+            <InfoItem
+              icon={require("../../assets/images/icons/messageicon.png")}
+              title="DOB"
+              value="sample@example.com"
+              isLast
+            />
+          </View>
+
+          <Text style={styles.sectionTitle}>Security</Text>
+
+          <View style={styles.card}>
+            <SecurityItem
+              icon={require("../../assets/images/icons/face.png")}
+              title="Face ID"
+              subtitle="Use Face ID to unlock the app"
+              value={faceIdEnabled}
+              onValueChange={setFaceIdEnabled}
+            />
+
+            <SecurityItem
+              icon={require("../../assets/images/icons/fingerprint.png")}
+              title="Fingerprint"
+              subtitle="Use Fingerprint to unlock the app"
+              value={fingerEnabled}
+              onValueChange={setFingerEnabled}
+            />
+          </View>
+
+          <Text style={styles.sectionTitle}>Appearance</Text>
         </View>
-
-        <Text style={styles.sectionTitle}>Security</Text>
-
-        <View style={styles.card}>
-          <SecurityItem
-            icon="scan-circle-outline"
-            title="Face ID"
-            subtitle="Use Face ID to unlock the app"
-            value={faceIdEnabled}
-            onValueChange={setFaceIdEnabled}
-          />
-
-          <SecurityItem
-            icon="finger-print-outline"
-            title="Fingerprint"
-            subtitle="Use Fingerprint to unlock the app"
-            value={fingerEnabled}
-            onValueChange={setFingerEnabled}
-          />
-        </View>
-
-        <Text style={styles.sectionTitle}>Appearance</Text>
-
-      
-
-   
       </ScrollView>
     </SafeAreaView>
   );
@@ -86,32 +78,31 @@ export default ProfileScreen;
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#F6F8FC",
+    backgroundColor: "#E2EAFE",
   },
 
   content: {
-    paddingHorizontal: 16,
     paddingBottom: 30,
   },
 
-  card: {
+  sheet: {
     backgroundColor: "#FFFFFF",
-    borderRadius: 20,
+    borderTopLeftRadius: 30,
+    borderTopRightRadius: 30,
     paddingHorizontal: 16,
-    marginTop: 12,
+    paddingTop: 20,
+    paddingBottom: 30,
+    marginTop: 10,
+  },
 
-    shadowColor: "#000",
-    shadowOffset: {
-      width: 0,
-      height: 2,
-    },
-    shadowOpacity: 0.05,
-    shadowRadius: 8,
-    elevation: 3,
+  card: {
+    borderRadius: 16,
+    paddingHorizontal: 16,
+    marginTop: 2,
   },
 
   sectionTitle: {
-    marginTop: 22,
+    marginTop: 8,
     marginBottom: 8,
     fontSize: 18,
     fontWeight: "700",

@@ -47,7 +47,9 @@ const MessageCard = ({ item }: Props) => {
           {item.message}
         </Text>
 
-        <Text style={styles.time}>{item.time}</Text>
+<View style={styles.timeRow}>
+  <Text style={styles.time}>{item.time}</Text>
+</View>
       </View>
     </TouchableOpacity>
   );
@@ -112,10 +114,25 @@ const styles = StyleSheet.create({
     marginTop: 6,
   },
 
-  time: {
-    marginTop: 10,
-    fontSize: 12,
-    color: "#9CA3AF",
-    fontWeight: "500",
-  },
+//   time: {
+//     marginTop: 10,
+//     fontSize: 12,
+//     color: "#9CA3AF",
+//     fontWeight: "500",
+//     width:"100%",
+//     borderWidth:2,
+//     display:"flex",
+//     justifyContent:"flex-end"
+//   },
+  timeRow: {
+  width: "100%",
+  alignItems: "flex-end",
+},
+
+time: {
+  marginTop: 10,
+  fontSize: 12,
+  color: "#9CA3AF",
+  fontWeight: "500",
+}
 });

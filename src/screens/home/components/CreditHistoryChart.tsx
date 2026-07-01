@@ -63,8 +63,9 @@ export default CreditHistoryChart;
 
 const styles = StyleSheet.create({
   container: {
-    marginTop: 20,
+    marginTop: 10,
     marginBottom: 20,
+    marginHorizontal: 4,
   },
 
   title: {

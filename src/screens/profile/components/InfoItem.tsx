@@ -1,34 +1,19 @@
 import React from "react";
-import { View, Text, StyleSheet } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { View, Text, StyleSheet, Image } from "react-native";
 
 interface InfoItemProps {
-  icon: keyof typeof Ionicons.glyphMap;
+  icon: any; // now it will be image source
   title: string;
   value: string;
   isLast?: boolean;
 }
 
-const InfoItem = ({
-  icon,
-  title,
-  value,
-  isLast = false,
-}: InfoItemProps) => {
+const InfoItem = ({ icon, title, value }: InfoItemProps) => {
   return (
-    <View
-      style={[
-        styles.container,
-        !isLast && styles.borderBottom,
-      ]}
-    >
-      {/* Icon */}
+    <View style={styles.container}>
+      {/* Image Icon */}
       <View style={styles.iconContainer}>
-        <Ionicons
-          name={icon}
-          size={18}
-          color="#4A6CF7"
-        />
+        <Image source={icon} style={styles.icon} />
       </View>
 
       {/* Text */}
@@ -46,12 +31,7 @@ const styles = StyleSheet.create({
   container: {
     flexDirection: "row",
     alignItems: "center",
-    paddingVertical: 16,
-  },
-
-  borderBottom: {
-    borderBottomWidth: 1,
-    borderBottomColor: "#F1F5F9",
+    paddingVertical: 5,
   },
 
   iconContainer: {
@@ -62,6 +42,12 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
     marginRight: 14,
+  },
+
+  icon: {
+    width: 18,
+    height: 18,
+    resizeMode: "contain",
   },
 
   content: {

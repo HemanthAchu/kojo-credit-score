@@ -32,10 +32,10 @@ const actions = [
 
 const QuickActions = () => {
   return (
-    <View style={styles.section}>
+    <View style={styles.card}>
       <View style={styles.actionsRow}>
         {actions.map((item) => (
-          <TouchableOpacity key={item.id} style={styles.actionBtn}>
+          <TouchableOpacity key={item.id} style={styles.actionItem}>
             <Image source={item.image} style={styles.actionImage} />
             <Text style={styles.actionText}>{item.name}</Text>
           </TouchableOpacity>
@@ -48,35 +48,37 @@ const QuickActions = () => {
 export default QuickActions;
 
 const styles = StyleSheet.create({
-  section: {
-    marginBottom: 16,
-  },
-
-  actionsRow: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-  },
-
-  actionBtn: {
-    width: "23%",
-    backgroundColor: "#fff",
-    paddingVertical: 12,
-    borderRadius: 12,
-    alignItems: "center",
+  card: {
+    backgroundColor: "#FFFFFF",
+    borderRadius: 18,
+    paddingVertical: 18,
+    paddingHorizontal: 12,
+    marginBottom: 18,
 
     shadowColor: "#000",
     shadowOffset: {
       width: 0,
       height: 2,
     },
-    shadowOpacity: 0.08,
-    shadowRadius: 4,
+    shadowOpacity: 0.06,
+    shadowRadius: 8,
     elevation: 3,
   },
 
+  actionsRow: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+  },
+
+  actionItem: {
+    flex: 1,
+    alignItems: "center",
+  },
+
   actionImage: {
-    width: 30,
-    height: 30,
+    width: 32,
+    height: 32,
     resizeMode: "contain",
     marginBottom: 8,
   },
@@ -86,6 +88,6 @@ const styles = StyleSheet.create({
     fontSize: 12,
     fontWeight: "600",
     color: "#111827",
-    lineHeight: 18,
+    lineHeight: 14,
   },
 });

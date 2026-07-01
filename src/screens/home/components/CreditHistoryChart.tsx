@@ -6,57 +6,55 @@ const screenWidth = Dimensions.get("window").width;
 
 const CreditHistoryChart = () => {
   return (
-    <View style={styles.card}>
+    <View style={styles.container}>
+      {/* Title Outside */}
       <Text style={styles.title}>Credit Score History</Text>
 
-      <LineChart
-        data={{
-          labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
-          datasets: [
-            {
-              // Up & Down values like the reference
-              data: [660, 700, 675, 710, 670, 710, 675, 750, 730],
-              color: () => "#3B82F6",
-              strokeWidth: 3,
+      {/* Card */}
+      <View style={styles.card}>
+        <LineChart
+          data={{
+            labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+            datasets: [
+              {
+                data: [660, 700, 675, 710, 670, 710, 675, 750, 730],
+                color: () => "#3B82F6",
+                strokeWidth: 3,
+              },
+            ],
+          }}
+          width={screenWidth - 55}
+          height={240}
+          yAxisInterval={1}
+          withDots={false}
+          withShadow={false}
+          withInnerLines
+          withOuterLines={false}
+          withVerticalLines={false}
+          withHorizontalLines
+          bezier
+          fromZero={false}
+          yLabelsOffset={10}
+          segments={4}
+          chartConfig={{
+            backgroundGradientFrom: "#fff",
+            backgroundGradientTo: "#fff",
+            decimalPlaces: 0,
+            color: () => "#3B82F6",
+            labelColor: () => "#9CA3AF",
+            propsForBackgroundLines: {
+              stroke: "#F1F5F9",
+              strokeWidth: 1,
             },
-          ],
-        }}
-        width={screenWidth - 55}
-        height={240}
-        yAxisInterval={1}
-        withDots={false}
-        withShadow={false}
-        withInnerLines={true}
-        withOuterLines={false}
-        withVerticalLines={false}
-        withHorizontalLines={true}
-        bezier
-        fromZero={false}
-        yLabelsOffset={10}
-        segments={4}
-        chartConfig={{
-          backgroundGradientFrom: "#fff",
-          backgroundGradientTo: "#fff",
-
-          decimalPlaces: 0,
-
-          color: () => "#3B82F6",
-
-          labelColor: () => "#9CA3AF",
-
-          propsForBackgroundLines: {
-            stroke: "#F1F5F9",
-            strokeWidth: 1,
-          },
-
-          propsForLabels: {
-            fontSize: 11,
-          },
-        }}
-        style={{
-          borderRadius: 16,
-        }}
-      />
+            propsForLabels: {
+              fontSize: 11,
+            },
+          }}
+          style={{
+            borderRadius: 16,
+          }}
+        />
+      </View>
     </View>
   );
 };
@@ -64,11 +62,9 @@ const CreditHistoryChart = () => {
 export default CreditHistoryChart;
 
 const styles = StyleSheet.create({
-  card: {
-    backgroundColor: "#fff",
-    borderRadius: 20,
-    padding: 16,
+  container: {
     marginTop: 20,
+    marginBottom: 20,
   },
 
   title: {
@@ -76,5 +72,20 @@ const styles = StyleSheet.create({
     fontWeight: "700",
     color: "#111827",
     marginBottom: 12,
+    marginLeft: 4,
+  },
+
+  card: {
+    backgroundColor: "#fff",
+    borderRadius: 20,
+
+    shadowColor: "#000",
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.06,
+    shadowRadius: 8,
+    elevation: 3,
   },
 });

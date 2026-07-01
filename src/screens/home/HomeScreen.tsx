@@ -29,11 +29,7 @@ const HomeScreen = () => {
           </View>
 
           <TouchableOpacity style={styles.iconBtn}>
-            <Ionicons
-              name="notifications-outline"
-              size={22}
-              color="#111827"
-            />
+            <Ionicons name="notifications-outline" size={22} color="#111827" />
           </TouchableOpacity>
         </View>
 

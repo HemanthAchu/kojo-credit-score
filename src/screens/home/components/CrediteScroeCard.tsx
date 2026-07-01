@@ -1,5 +1,5 @@
 import React from "react";
-import { View, Text, StyleSheet } from "react-native";
+import { View, Text, StyleSheet, Image } from "react-native";
 import Svg, {
   Path,
   Circle,
@@ -63,7 +63,13 @@ const CreditScoreCard = () => {
       <View style={styles.bottom}>
         <Text style={styles.limit}>400</Text>
 
-        <Text style={styles.update}>📅 update on 02 Oct 2024</Text>
+        <View style={styles.updateContainer}>
+          <Image
+            source={require("../../../assets/images/icons/calender.png")}
+            style={styles.calendarIcon}
+          />
+          <Text style={styles.updateText}>Updated on 02 Oct 2024</Text>
+        </View>
 
         <Text style={styles.limit}>850</Text>
       </View>
@@ -77,7 +83,8 @@ const styles = StyleSheet.create({
   card: {
     backgroundColor: "#fff",
     borderRadius: 22,
-    padding: 20,
+    paddingBottom: 10,
+    paddingHorizontal: 20,
     marginBottom: 20,
   },
 
@@ -85,7 +92,22 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
   },
+  updateContainer: {
+    flexDirection: "row",
+    alignItems: "center",
+  },
 
+  calendarIcon: {
+    width: 16,
+    height: 16,
+    resizeMode: "contain",
+    marginRight: 6,
+  },
+
+  updateText: {
+    fontSize: 13,
+    color: "#9CA3AF",
+  },
   centerContent: {
     position: "absolute",
     top: 48,

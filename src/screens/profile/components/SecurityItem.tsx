@@ -1,9 +1,10 @@
 import React from "react";
 import { View, Text, StyleSheet, Image } from "react-native";
 import CustomSwitch from "../../../components/ui/CustomSwitch/CustomSwitch";
+import { Colors } from "../../../theme";
 
 interface SecurityItemProps {
-  icon: any; // 👈 image source
+  icon: any;
   title: string;
   subtitle: string;
   value: boolean;
@@ -20,18 +21,13 @@ const SecurityItem = ({
 }: SecurityItemProps) => {
   return (
     <View style={styles.container}>
-      {/* Left Image Icon */}
       <View style={styles.iconContainer}>
         <Image source={icon} style={styles.icon} />
       </View>
-
-      {/* Text Content */}
       <View style={styles.content}>
         <Text style={styles.title}>{title}</Text>
         <Text style={styles.subtitle}>{subtitle}</Text>
       </View>
-
-      {/* Custom Switch */}
       <View style={{ transform: [{ scaleX: 1.4 }, { scaleY: 1.4 }] }}>
         <CustomSwitch value={value} onValueChange={onValueChange} />
       </View>
@@ -52,7 +48,7 @@ const styles = StyleSheet.create({
     width: 42,
     height: 42,
     borderRadius: 21,
-    backgroundColor: "#EEF4FF",
+    backgroundColor: Colors.background,
     justifyContent: "center",
     alignItems: "center",
     marginRight: 14,
@@ -72,13 +68,13 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 15,
     fontWeight: "600",
-    color: "#111827",
+    color: Colors.textPrimary,
   },
 
   subtitle: {
     marginTop: 4,
     fontSize: 12,
-    color: "#9CA3AF",
+    color: Colors.textSecondary,
     lineHeight: 18,
   },
 });

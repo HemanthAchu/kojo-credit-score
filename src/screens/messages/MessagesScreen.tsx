@@ -2,7 +2,6 @@ import React from "react";
 import {
   View,
   SectionList,
-  StyleSheet,
   SafeAreaView,
   TouchableOpacity,
   Text,
@@ -11,6 +10,7 @@ import {
 import SearchBar from "./components/SearchBar";
 import MessageCard from "./components/MessageCard";
 import MessageHeader from "./components/MeassageHeader";
+import styles from "./styles";
 
 const messageSections = [
   {
@@ -104,81 +104,3 @@ const MessageScreen = () => {
 };
 
 export default MessageScreen;
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: "#E2EAFE",
-
-    paddingTop: 50,
-  },
-
-  cardContainer: {
-    flex: 1,
-    backgroundColor: "#FFFFFF",
-    marginTop: 10,
-    borderTopLeftRadius: 28,
-    borderTopRightRadius: 28,
-    paddingHorizontal: 12,
-    paddingTop: 10,
-  },
-
-  searchBox: {
-    marginTop: 20,
-    height: 48,
-    justifyContent: "center",
-    alignItems: "center",
-    marginBottom: -10,
-  },
-
-  listContent: {
-    paddingBottom: 100,
-  },
-
-  sectionHeader: {
-    width: "100%",
-    flexDirection: "row",
-    justifyContent: "space-between",
-    alignItems: "center",
-    marginTop: 20,
-    marginBottom: 10,
-  },
-
-  sectionTitle: {
-    fontSize: 15,
-    fontWeight: "500",
-    color: "#111827",
-  },
-
-  rightText: {
-    fontSize: 12,
-    color: "#9CA3AF",
-    fontWeight: "500",
-  },
-
-  chatButton: {
-    position: "absolute",
-    left: 16,
-    right: 16,
-    bottom: 95,
-    height: 54,
-    backgroundColor: "#4A6CF7",
-    borderRadius: 14,
-    justifyContent: "center",
-    alignItems: "center",
-    elevation: 10,
-    shadowColor: "#4A6CF7",
-    shadowOpacity: 0.25,
-    shadowRadius: 10,
-    shadowOffset: {
-      width: 0,
-      height: 6,
-    },
-  },
-
-  chatButtonText: {
-    color: "#FFFFFF",
-    fontSize: 16,
-    fontWeight: "700",
-  },
-});

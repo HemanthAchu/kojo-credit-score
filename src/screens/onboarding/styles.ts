@@ -32,7 +32,7 @@ const styles = StyleSheet.create({
     lineHeight: 42,
     letterSpacing: 0,
     fontFamily: "SF Pro Display",
-    color: "#111",
+    color: Colors.textPrimary,
     marginBottom: 14,
   },
 
@@ -41,7 +41,7 @@ const styles = StyleSheet.create({
     fontWeight: "300",
     lineHeight: 20,
     letterSpacing: 0,
-    color: "#000000",
+    color: Colors.black,
   },
 
   footer: {
@@ -55,7 +55,7 @@ const styles = StyleSheet.create({
     height: 70,
     borderRadius: 35,
     borderWidth: 3,
-    borderColor: "#4A6CF7",
+    borderColor: Colors.primary,
     justifyContent: "center",
     alignItems: "center",
   },
@@ -64,11 +64,11 @@ const styles = StyleSheet.create({
     width: 64,
     height: 64,
     borderRadius: 32,
-    backgroundColor: "#4A6CF7",
+    backgroundColor: Colors.primary,
     justifyContent: "center",
     alignItems: "center",
     borderWidth: 4,
-    borderColor: "#ffffff",
+    borderColor: Colors.white,
   },
 });
 

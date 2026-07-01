@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { View, TouchableOpacity, Animated, StyleSheet } from "react-native";
+import { Colors } from "../../../theme";
 
 const CustomSwitch = ({ value, onValueChange }: any) => {
   const [anim] = useState(new Animated.Value(value ? 1 : 0));
@@ -37,21 +38,21 @@ const styles = StyleSheet.create({
   track: {
     width: 43,
     height: 25,
-    borderRadius: 14,
-    backgroundColor: "#E5E7EB",
+    borderRadius: 12,
+    backgroundColor: Colors.lightGray,
     justifyContent: "center",
     paddingHorizontal: 2,
   },
 
   trackActive: {
-    backgroundColor: "#4A6CF7",
+    backgroundColor: Colors.primary,
   },
 
   thumb: {
     width: 23,
     height: 23,
     borderRadius: 11,
-    backgroundColor: "#fff",
+    backgroundColor: Colors.white,
     position: "absolute",
   },
 });

@@ -10,6 +10,7 @@ import CountryPicker, {
 import { Ionicons } from "@expo/vector-icons";
 
 import styles from "./styles";
+import { Colors } from "../../../theme";
 
 interface PhoneInputProps<T extends FieldValues> {
   label: string;
@@ -79,7 +80,7 @@ const PhoneInput = <T extends FieldValues>({
               keyboardType="phone-pad"
               onChangeText={onChange}
               style={styles.input}
-              placeholderTextColor="#6E6E6E73"
+              placeholderTextColor={Colors.placeholderTextColor}
             
             />
           )}

@@ -5,8 +5,10 @@ import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import HomeScreen from "../screens/home/HomeScreen";
 import MessagesScreen from "../screens/messages/MessagesScreen";
 import ProfileScreen from "../screens/profile/ProfileScreen";
+// test screen
 import HistoryScreen from "../screens/messages/MessagesScreen";
 import WalletScreen from "../screens/messages/MessagesScreen";
+import { Colors } from "../theme";
 
 const Tab = createBottomTabNavigator();
 
@@ -51,7 +53,7 @@ const BottomTabs = () => {
                   style={[
                     styles.icon,
                     {
-                      tintColor: focused ? "#4A6CF7" : "#8E8E93",
+                      tintColor: focused ? Colors.primary : Colors.gray,
                     },
                   ]}
                 />
@@ -79,7 +81,7 @@ const styles = StyleSheet.create({
     position: "absolute",
     height: 78,
     borderTopWidth: 0,
-    backgroundColor: "#FFFFFF",
+    backgroundColor: Colors.white,
     elevation: 10,
     paddingTop: 8,
     paddingBottom: 8,
@@ -108,7 +110,7 @@ const styles = StyleSheet.create({
   },
 
   profileOuterActive: {
-    borderColor: "#4A6CF7",
+    borderColor: Colors.primary,
     marginTop: 20,
   },
 
@@ -124,6 +126,6 @@ const styles = StyleSheet.create({
     marginTop: 3,
     fontSize: 11,
     fontWeight: "600",
-    color: "#4A6CF7",
+    color: Colors.primary,
   },
 });

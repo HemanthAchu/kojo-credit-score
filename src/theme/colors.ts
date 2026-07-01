@@ -1,17 +1,17 @@
-
 //  update will later
 const Colors = {
-  primary: "#4A6CF7",
+  primary: "#346AFD",
   secondary: "#EEF3FF",
 
-  background: "#F7F8FC",
+  background: "#E2EAFE",
   surface: "#FFFFFF",
 
-  textPrimary: "#1A1A1A",
-  textSecondary: "#7A7A7A",
-
-  border: "#E5E7EB",
-
+  textPrimary: "#222222",
+  textSecondary: "#AEAEB2",
+  gray: "#6E6E6E",
+  lightGray: "#E5E7EB",
+  border: "#6B72801A",
+  placeholderTextColor: "#6E6E6E73",
   success: "#22C55E",
   warning: "#F59E0B",
   danger: "#EF4444",

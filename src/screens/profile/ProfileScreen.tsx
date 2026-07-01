@@ -1,10 +1,10 @@
 import React, { useState } from "react";
-import { SafeAreaView, ScrollView, StyleSheet, View, Text } from "react-native";
-
+import { SafeAreaView, ScrollView, View, Text } from "react-native";
 import ProfileHeader from "./components/ProfileHeader";
 import InfoItem from "./components/InfoItem";
 import SecurityItem from "./components/SecurityItem";
 import ProfileCard from "./components/ProfileCard";
+import styles from "./styles";
 
 const ProfileScreen = () => {
   const [faceIdEnabled, setFaceIdEnabled] = useState(false);
@@ -18,7 +18,6 @@ const ProfileScreen = () => {
         showsVerticalScrollIndicator={false}
         contentContainerStyle={styles.content}
       >
-        {/* SINGLE WHITE CONTAINER */}
         <View style={styles.sheet}>
           <ProfileCard
             name="Sarah Joe"
@@ -65,7 +64,7 @@ const ProfileScreen = () => {
               onValueChange={setFingerEnabled}
             />
           </View>
-
+          {/* update been later */}
           <Text style={styles.sectionTitle}>Appearance</Text>
         </View>
       </ScrollView>
@@ -74,39 +73,3 @@ const ProfileScreen = () => {
 };
 
 export default ProfileScreen;
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: "#E2EAFE",
-  },
-
-  content: {
-    paddingBottom: 30,
-  },
-
-  sheet: {
-    backgroundColor: "#FFFFFF",
-    borderTopLeftRadius: 30,
-    borderTopRightRadius: 30,
-    paddingHorizontal: 16,
-    paddingTop: 20,
-    paddingBottom: 30,
-    marginTop: 10,
-  },
-
-  card: {
-    borderRadius: 16,
-    paddingHorizontal: 16,
-    marginTop: 2,
-  },
-
-  sectionTitle: {
-    marginTop: 8,
-    marginBottom: 8,
-    fontSize: 18,
-    fontWeight: "700",
-    color: "#111827",
-    marginLeft: 4,
-  },
-});

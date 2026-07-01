@@ -1,9 +1,10 @@
 import { StyleSheet } from "react-native";
+import { Colors } from "../../theme";
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#ffffff",
+    backgroundColor: Colors.white,
   },
   inner: {
     flex: 1,
@@ -21,7 +22,7 @@ const styles = StyleSheet.create({
   subtitle: {
     fontSize: 18,
     fontWeight: "600",
-    color: "#4A6CF7",
+    color: Colors.primary,
     marginTop: 8,
     textAlign: "center",
 
@@ -29,7 +30,7 @@ const styles = StyleSheet.create({
   },
 
   card: {
-    backgroundColor: "#fff",
+    backgroundColor: Colors.primary,
     borderRadius: 20,
     padding: 20,
     elevation: 5,
@@ -40,14 +41,14 @@ const styles = StyleSheet.create({
     fontWeight: "bold",
   },
   desc: {
-    color: "#666",
+    color: Colors.textSecondary,
     marginBottom: 15,
   },
 
   inputBox: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#F3F5FF",
+    backgroundColor: Colors.white,
     borderRadius: 12,
     paddingHorizontal: 12,
     marginTop: 10,
@@ -67,12 +68,12 @@ const styles = StyleSheet.create({
 
   forgot: {
     textAlign: "right",
-    color: "#4A6CF7",
+    color: Colors.primary,
     marginTop: 10,
   },
 
   button: {
-    backgroundColor: "#4A6CF7",
+    backgroundColor: Colors.primary,
     padding: 15,
     borderRadius: 12,
     marginTop: 20,
@@ -80,13 +81,13 @@ const styles = StyleSheet.create({
   },
 
   buttonText: {
-    color: "#fff",
+    color: Colors.white,
     fontWeight: "bold",
   },
 
   signup: {
     textAlign: "center",
-    color: "#666",
+    color: Colors.textSecondary,
   },
   rowInput: {
     flexDirection: "row",
@@ -97,7 +98,7 @@ const styles = StyleSheet.create({
   countryBox: {
     padding: 12,
     borderWidth: 1,
-    borderColor: "#ddd",
+    borderColor: Colors.textSecondary,
     borderRadius: 10,
     marginRight: 10,
   },
@@ -105,7 +106,7 @@ const styles = StyleSheet.create({
   inputFlex: {
     flex: 1,
     borderWidth: 1,
-    borderColor: "#ddd",
+    borderColor: Colors.white,
     padding: 12,
     borderRadius: 10,
   },
@@ -114,7 +115,7 @@ const styles = StyleSheet.create({
     marginTop: 10,
     marginBottom: 5,
     fontSize: 13,
-    color: "#333",
+    color: Colors.black,
     fontWeight: "500",
   },
 
@@ -127,46 +128,46 @@ const styles = StyleSheet.create({
   },
 
   biometricText: {
-    marginLeft: 8, 
+    marginLeft: 8,
     fontSize: 12,
     fontWeight: "500",
-    color: "#717275",
+    color: Colors.gray,
   },
-keepRow: {
-  flexDirection: "row",
-  justifyContent: "space-between",
-  marginTop: 15,
-  alignItems: "center",
-},
+  keepRow: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    marginTop: 15,
+    alignItems: "center",
+  },
 
-textStyle: {
-  fontFamily: "SF Pro",
-  fontWeight: "400",
-  fontSize: 13,
-  lineHeight: 13, 
-  letterSpacing: 0.13, 
-  color: "#6E6E6E", 
-  opacity: 1,
-  width: 116,
-  height: 16,
-},
-signupText: {
-  fontFamily: "SF Pro",
-  fontWeight: "400",
-  fontSize: 13,
-  lineHeight: 13,
-  letterSpacing: 0.13,
-  color: "#6E6E6E",
-},
+  textStyle: {
+    fontFamily: "SF Pro",
+    fontWeight: "400",
+    fontSize: 13,
+    lineHeight: 13,
+    letterSpacing: 0.13,
+    color: Colors.gray,
+    opacity: 1,
+    width: 116,
+    height: 16,
+  },
+  signupText: {
+    fontFamily: "SF Pro",
+    fontWeight: "400",
+    fontSize: 13,
+    lineHeight: 13,
+    letterSpacing: 0.13,
+    color: Colors.gray,
+  },
 
-signupLink: {
-  fontFamily: "SF Pro",
-  fontWeight: "500", 
-  fontSize: 16,
-  lineHeight: 16,
-  letterSpacing: 0.16,
-  color: "#4A6CF7",
-},
+  signupLink: {
+    fontFamily: "SF Pro",
+    fontWeight: "500",
+    fontSize: 16,
+    lineHeight: 16,
+    letterSpacing: 0.16,
+    color: Colors.primary,
+  },
 });
 
 export default styles;

@@ -1,16 +1,15 @@
 import React from "react";
 import { View, Text, StyleSheet, Dimensions } from "react-native";
 import { LineChart } from "react-native-chart-kit";
+import { Colors } from "../../../theme";
 
 const screenWidth = Dimensions.get("window").width;
 
 const CreditHistoryChart = () => {
   return (
     <View style={styles.container}>
-      {/* Title Outside */}
       <Text style={styles.title}>Credit Score History</Text>
 
-      {/* Card */}
       <View style={styles.card}>
         <LineChart
           data={{
@@ -18,7 +17,7 @@ const CreditHistoryChart = () => {
             datasets: [
               {
                 data: [660, 700, 675, 710, 670, 710, 675, 750, 730],
-                color: () => "#3B82F6",
+                color: () => Colors.primary,
                 strokeWidth: 3,
               },
             ],
@@ -40,8 +39,8 @@ const CreditHistoryChart = () => {
             backgroundGradientFrom: "#fff",
             backgroundGradientTo: "#fff",
             decimalPlaces: 0,
-            color: () => "#3B82F6",
-            labelColor: () => "#9CA3AF",
+            color: () => Colors.primary,
+            labelColor: () => Colors.textSecondary,
             propsForBackgroundLines: {
               stroke: "#F1F5F9",
               strokeWidth: 1,
@@ -74,16 +73,16 @@ const styles = StyleSheet.create({
     fontSize: 16,
     lineHeight: 24,
     letterSpacing: 0,
-    color: "#111827",
+    color: Colors.textPrimary,
     marginBottom: 12,
     marginLeft: 4,
   },
 
   card: {
-    backgroundColor: "#fff",
+    backgroundColor: Colors.white,
     borderRadius: 20,
 
-    shadowColor: "#000",
+    shadowColor: Colors.black,
     shadowOffset: {
       width: 0,
       height: 2,

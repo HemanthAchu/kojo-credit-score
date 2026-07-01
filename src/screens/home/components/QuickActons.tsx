@@ -1,5 +1,6 @@
 import React from "react";
 import { View, Text, TouchableOpacity, Image, StyleSheet } from "react-native";
+import { Colors } from "../../../theme";
 
 const actions = [
   {
@@ -43,7 +44,7 @@ export default QuickActions;
 
 const styles = StyleSheet.create({
   card: {
-    backgroundColor: "#FFFFFF",
+    backgroundColor: Colors.white,
     borderRadius: 18,
     paddingVertical: 18,
     paddingHorizontal: 12,
@@ -68,12 +69,12 @@ const styles = StyleSheet.create({
     marginBottom: 8,
   },
 
-actionText: {
-  fontFamily: "Poppins",
-  fontWeight: "400",
-  fontSize: 12,
-  lineHeight: 16,
-  color: "#75829d",
-  textAlign: "center",
-},
+  actionText: {
+    fontFamily: "Poppins",
+    fontWeight: "400",
+    fontSize: 12,
+    lineHeight: 16,
+    color: Colors.textSecondary,
+    textAlign: "center",
+  },
 });

@@ -1,6 +1,7 @@
 import React from "react";
 import { View, Text, StyleSheet, Image } from "react-native";
 import Svg, { Path, Defs, LinearGradient, Stop } from "react-native-svg";
+import { Colors } from "../../../theme";
 
 const CreditScoreCard = () => {
   return (
@@ -23,7 +24,7 @@ const CreditScoreCard = () => {
             </LinearGradient>
           </Defs>
 
-          {/* Colored Arc */}
+     
           <Path
             d="M40 160 A120 120 0 0 1 280 160"
             stroke="url(#scoreGradient)"
@@ -33,7 +34,7 @@ const CreditScoreCard = () => {
             strokeDasharray="255 122"
           />
 
-          {/* Grey Arc */}
+      
           <Path
             d="M40 160 A120 120 0 0 1 280 160"
             stroke="#E5E7EB"
@@ -73,7 +74,7 @@ export default CreditScoreCard;
 
 const styles = StyleSheet.create({
   card: {
-    backgroundColor: "#fff",
+    backgroundColor: Colors.white,
     borderRadius: 22,
     paddingHorizontal: 20,
 
@@ -100,7 +101,7 @@ const styles = StyleSheet.create({
     lineHeight: 25,
     letterSpacing: 0,
     textAlign: "center",
-    color: "#6B7280",
+    color: Colors.textSecondary,
   },
 
   score: {
@@ -110,7 +111,7 @@ const styles = StyleSheet.create({
     lineHeight: 48,
     letterSpacing: 0,
     textAlign: "center",
-    color: "#232340",
+    color: Colors.textPrimary,
   },
 
   plus: {
@@ -120,7 +121,7 @@ const styles = StyleSheet.create({
     lineHeight: 20,
     letterSpacing: 0,
     textAlign: "center",
-    color: "#34C759",
+    color: Colors.success,
   },
   bottom: {
     marginTop: -8,
@@ -132,7 +133,7 @@ const styles = StyleSheet.create({
   limit: {
     fontSize: 18,
     fontWeight: "500",
-    color: "#444",
+    color: Colors.black,
     lineHeight: 20,
   },
 
@@ -155,6 +156,6 @@ const styles = StyleSheet.create({
     lineHeight: 20,
     letterSpacing: 0,
     textAlign: "center",
-    color: "#9CA3AF",
+    color: Colors.textSecondary,
   },
 });

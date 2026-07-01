@@ -1,12 +1,6 @@
 import React from "react";
-import {
-  View,
-  Text,
-  Image,
-
-  StyleSheet,
-} from "react-native";
-
+import { View, Text, Image, StyleSheet } from "react-native";
+import { Colors } from "../../../theme";
 
 interface ProfileCardProps {
   name: string;
@@ -16,15 +10,11 @@ interface ProfileCardProps {
 const ProfileCard = ({ name, image }: ProfileCardProps) => {
   return (
     <View style={styles.card}>
-      {/* Avatar */}
       <View style={styles.avatarWrapper}>
         <Image source={image} style={styles.avatar} />
       </View>
 
-      {/* Name */}
       <Text style={styles.name}>{name}</Text>
-
-      {/* Subtitle */}
     </View>
   );
 };
@@ -33,12 +23,10 @@ export default ProfileCard;
 
 const styles = StyleSheet.create({
   card: {
-    backgroundColor: "#FFFFFF",
+    backgroundColor: Colors.white,
     borderRadius: 24,
     paddingVertical: 28,
     alignItems: "center",
-
-
   },
 
   avatarWrapper: {
@@ -51,19 +39,18 @@ const styles = StyleSheet.create({
     height: 150,
     borderRadius: 75,
     borderWidth: 3,
-    borderColor: "#4A6CF7",
+    borderColor: Colors.primary,
   },
-
 
   name: {
     fontSize: 22,
     fontWeight: "700",
-    color: "#111827",
+    color: Colors.textPrimary,
   },
 
   subtitle: {
     marginTop: 6,
     fontSize: 14,
-    color: "#6B7280",
+    color: Colors.textSecondary,
   },
 });

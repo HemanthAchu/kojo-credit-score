@@ -15,6 +15,7 @@ import Button from "../../components/ui/Button/Button";
 import FormInput from "../../components/ui/FormInput";
 import PhoneInput from "../../components/ui/PhoneInput/PhoneInput";
 import CustomSwitch from "../../components/ui/CustomSwitch/CustomSwitch";
+import { Colors } from "../../theme";
 
 type LoginFormData = {
   phone: string;
@@ -93,7 +94,7 @@ const LoginScreen = ({ navigation }: any) => {
           onPress={() => setBiometric(!biometric)}
           activeOpacity={0.7}
         >
-          <Ionicons name="finger-print" size={22} color="#4A6CF7" />
+          <Ionicons name="finger-print" size={22} color={Colors.primary} />
 
           <Text style={styles.biometricText}>Use Biometric Login</Text>
         </TouchableOpacity>

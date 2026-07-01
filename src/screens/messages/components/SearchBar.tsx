@@ -1,13 +1,14 @@
 import React from "react";
 import { View, TextInput, StyleSheet, TouchableOpacity } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
+import { Colors } from "../../../theme";
 
 const SearchBar = () => {
   return (
     <View style={styles.container}>
       <TextInput
         placeholder="Search Your messages"
-        placeholderTextColor="#B8BCC8"
+        placeholderTextColor={Colors.placeholderTextColor}
         style={styles.input}
       />
 
@@ -15,7 +16,7 @@ const SearchBar = () => {
         <Ionicons
           name="search-outline"
           size={20}
-          color="#B8BCC8"
+          color={Colors.textSecondary}
           style={styles.searchIcon}
         />
       </TouchableOpacity>
@@ -29,14 +30,14 @@ const styles = StyleSheet.create({
   container: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#FFFFFF",
+    backgroundColor: Colors.white,
     borderRadius: 26,
     paddingHorizontal: 15,
 
     height: 54,
     marginBottom: 16,
     borderWidth: 1,
-    borderColor: "#6B72801A",
+    borderColor: Colors.border,
   },
 
   searchIcon: {
@@ -46,6 +47,6 @@ const styles = StyleSheet.create({
   input: {
     flex: 1,
     fontSize: 13,
-    color: "#111827",
+    color: Colors.black,
   },
 });

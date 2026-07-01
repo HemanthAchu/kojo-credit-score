@@ -1,5 +1,6 @@
 import React from "react";
 import { View, Text, Image, StyleSheet, TouchableOpacity } from "react-native";
+import { Colors } from "../../../theme";
 
 interface MessageItem {
   id: string;
@@ -54,13 +55,12 @@ export default MessageCard;
 const styles = StyleSheet.create({
   card: {
     flexDirection: "row",
-    backgroundColor: "#FFFFFF",
+    backgroundColor: Colors.white,
     borderRadius: 18,
     padding: 14,
     marginBottom: 9,
-
     borderWidth: 1,
-    borderColor: "#6B72801A",
+    borderColor:Colors.border,
   },
 
   avatar: {
@@ -89,7 +89,7 @@ const styles = StyleSheet.create({
     fontSize: 16,
     lineHeight: 16,
     letterSpacing: 0.16,
-    color: "#111827",
+    color: Colors.textPrimary,
     marginRight: 8,
     marginBottom:3
   },
@@ -107,20 +107,9 @@ const styles = StyleSheet.create({
     lineHeight: 13,
     letterSpacing: 0,
     textAlign: "justify",
-    color: "#AEAEB2",
+    color: Colors.textSecondary,
     marginTop: 6,
   },
-
-  //   time: {
-  //     marginTop: 10,
-  //     fontSize: 12,
-  //     color: "#9CA3AF",
-  //     fontWeight: "500",
-  //     width:"100%",
-  //     borderWidth:2,
-  //     display:"flex",
-  //     justifyContent:"flex-end"
-  //   },
   timeRow: {
     width: "100%",
     alignItems: "flex-end",
@@ -129,7 +118,7 @@ const styles = StyleSheet.create({
   time: {
     marginTop: 10,
     fontSize: 12,
-    color: "#9CA3AF",
+    color: Colors.textSecondary,
     fontWeight: "500",
   },
 });

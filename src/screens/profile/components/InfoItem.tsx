@@ -1,8 +1,9 @@
 import React from "react";
 import { View, Text, StyleSheet, Image } from "react-native";
+import { Colors } from "../../../theme";
 
 interface InfoItemProps {
-  icon: any; // now it will be image source
+  icon: any;
   title: string;
   value: string;
   isLast?: boolean;
@@ -11,12 +12,9 @@ interface InfoItemProps {
 const InfoItem = ({ icon, title, value }: InfoItemProps) => {
   return (
     <View style={styles.container}>
-      {/* Image Icon */}
       <View style={styles.iconContainer}>
         <Image source={icon} style={styles.icon} />
       </View>
-
-      {/* Text */}
       <View style={styles.content}>
         <Text style={styles.title}>{title}</Text>
         <Text style={styles.value}>{value}</Text>
@@ -38,7 +36,7 @@ const styles = StyleSheet.create({
     width: 38,
     height: 38,
     borderRadius: 19,
-    backgroundColor: "#EEF4FF",
+    backgroundColor: Colors.background,
     justifyContent: "center",
     alignItems: "center",
     marginRight: 14,
@@ -57,12 +55,12 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 14,
     fontWeight: "600",
-    color: "#374151",
+    color: Colors.textPrimary,
     marginBottom: 4,
   },
 
   value: {
     fontSize: 13,
-    color: "#9CA3AF",
+    color: Colors.textSecondary,
   },
 });

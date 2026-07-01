@@ -1,9 +1,8 @@
 import { View, Text, Image, TouchableOpacity } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { NativeStackScreenProps } from "@react-navigation/native-stack";
-
 import styles from "./styles";
-// import { Colors } from "../../theme/colors";
+import { Colors } from "../../theme";
 
 type RootStackParamList = {
   Onboarding: undefined;
@@ -32,15 +31,13 @@ const OnboardingScreen = ({ navigation }: Props) => {
         </Text>
 
         <View style={styles.footer}>
-          <View style={{ flex: 1, borderWidth: 1, borderColor: "#ffff" }} />
-
           <View style={styles.nextBorder}>
             <TouchableOpacity
               style={styles.nextButton}
               activeOpacity={0.8}
               onPress={() => navigation.navigate("Login")}
             >
-              <Ionicons name="arrow-forward" size={26} color="#fff" />
+              <Ionicons name="arrow-forward" size={26} color={Colors.white} />
             </TouchableOpacity>
           </View>
         </View>
